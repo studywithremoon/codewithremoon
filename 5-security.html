@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CodeWithRemoon — كورس أمان المواقع مجانًا</title>
+<meta name="description" content="كورس مجاني بالعربي في أساسيات أمان المواقع (دفاعي): XSS، SQL Injection، الباسوردات، HTTPS، الصلاحيات، حماية المفاتيح. تتعلمه عمليًا على مواقعك انت بس.">
+<meta name="theme-color" content="#080d16">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CodeWithRemoon — كورس أمان المواقع">
+<meta property="og:description" content="أساسيات حماية موقعك من أشهر الثغرات، دروس وفلاش كاردز واختبارات وشهادة إتمام.">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-head" id="siteHead">
+  <div class="head-inner">
+    <a class="brand" href="#/" aria-label="CodeWithRemoon الرئيسية">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+      <span class="brand-text">CodeWith<strong>Remoon</strong></span>
+    </a>
+    <nav class="nav" aria-label="التنقل">
+      <a href="#/" data-nav="home">الرئيسية</a>
+      <a href="#/path" data-nav="path">المسار</a>
+      <a href="#/progress" data-nav="progress">تقدمي</a>
+      <a href="#/about" data-nav="about">عن الموقع</a>
+    </nav>
+    <div class="head-actions">
+      <button class="icon-btn" id="searchBtn" type="button" aria-label="بحث في الدروس" title="بحث ( / )">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 4.2 12.6l4.1 4.1 1.4-1.4-4.1-4.1A7 7 0 0 0 11 4zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg>
+      </button>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي" title="الوضع الليلي/النهاري">
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0-14 1 2.2h-2L12 3zm0 18 1-2.2h-2L12 21zM3 12l2.2-1v2L3 12zm18 0-2.2 1v-2L21 12zM5.6 5.6l2.3.7-1.6 1.6-1.4-1.6 1.4-1.4zm12.8 12.8 1.4-1.4-2.3-.7 1.6 1.6-1.4 1.4-1.4-1.4zM18.4 5.6 17 7l2.3.7 1.4-1.4-1.4-1.4zM5.6 18.4 7 17l-2.3-.7-1.4 1.4 1.4 1.4z"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="readbar" id="readbar" aria-hidden="true"></div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-brand">
+      <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+      <div>
+        <div class="foot-title">CodeWithRemoon</div>
+        <p class="muted small">منهج برمجة كامل، بالعربي، ومجاني 100%. من غير اشتراكات ولا إعلانات.</p>
+      </div>
+    </div>
+    <div class="foot-links">
+      <a href="#/path">المسار الكامل</a>
+      <a href="#/progress">تقدمي</a>
+      <a href="#/cert">الشهادة</a>
+      <a href="#/about">عن الموقع والاعتماد</a>
+      <a href="#/verify">التحقق من شهادة</a>
+    </div>
+  </div>
+  <div class="foot-credit">إعداد ✨ <strong>Remoon Esam</strong> ✨</div>
+</footer>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="بحث في الدروس">
+    <div class="search-row">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 4.2 12.6l4.1 4.1 1.4-1.4-4.1-4.1A7 7 0 0 0 11 4zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/></svg>
+      <input id="searchInput" type="search" placeholder="دوّر على درس، كلمة، أو موضوع… (مثال: virtual, Big-O, JOIN)" autocomplete="off" aria-label="كلمة البحث">
+      <button class="icon-btn" id="searchClose" type="button" aria-label="إغلاق البحث">✕</button>
+    </div>
+    <div class="search-results" id="searchResults" aria-live="polite"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+window.CWR_COURSE = {
+  id: 'security', data: 'security.json', ver: 'security-version.json', ls: 'cwr.sec.v1', dk: 'cwr.sec.data', prefix: 'CWS',
+  name: 'أمان المواقع', pageTitle: 'كورس أمان المواقع مجانًا',
+  certTitle: 'شهادة إتمام كورس أمان المواقع',
+  certSub: 'أساسيات أمان تطبيقات الويب (دفاعي): XSS وSQL Injection والباسوردات والصلاحيات وحماية المفاتيح',
+  heroH1: '<h1>احمي موقعك <span class="grad-text">قبل ما يتخترق</span><br>بالتطبيق العملي</h1>',
+  heroLead: 'كورس دفاعي بالعربي لأي حد بيعمل موقع: ثغرات الويب الشائعة بتحصل ليه، وإزاي تقفلها في كودك. كل تجربة بتتعمل على مشروعك انت بس. مفيش أدوات هجوم على مواقع الناس. فلاش كاردز واختبارات وشهادة إتمام برقم تحقق.',
+  heroCode: '<span class="c">// السعر لازم يتحسب في السيرفر</span>\nconst item = db.getItem(req.body.id);\nconst total = item.price * qty;\n<span class="c">// مش من اللي بعته المتصفح!</span>',
+  feat: 'كل أمثلة الكود (Python وJavaScript) اتشغّلت قبل النشر ونتايجها متطابقة مع الشرح، والتطبيق بيتم على مشروعك انت بس.',
+  aboutWhat: 'CodeWithRemoon موقع تعليمي مجاني. الكورس ده بيشرح أساسيات أمان تطبيقات الويب من ناحية الدفاع: تفهم الثغرة وتقفلها في موقعك. ممنوع تجرب على موقع مش بتاعك، وده مكتوب في أول درس مع الجانب القانوني.',
+  other: { href: 'index.html', title: 'منهج البرمجة الكامل', desc: 'C++ وOOP وSOLID والخوارزميات وهياكل البيانات وقواعد البيانات وغيرها.' }
+};
+</script>
+<script src="qrcode.min.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

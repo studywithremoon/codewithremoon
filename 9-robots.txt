@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://codewithremoon.github.io/sitemap.xml

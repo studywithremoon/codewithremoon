@@ -343,3 +343,6 @@ html[data-theme="light"] .q-fb.no{color:#9f1239}
 .code pre,.code pre code,code{font-variant-ligatures:none;font-feature-settings:"liga" 0,"calt" 0}
 
 .foot-credit>div+div{margin-top:.35rem}.wa-link{color:var(--accent,#2dd4bf);font-weight:700;direction:ltr;unicode-bidi:isolate}.wa-link:hover{text-decoration:underline}
+/* watermark */
+body::after{content:"Remoon Esam";position:fixed;bottom:10px;left:14px;z-index:2;font:600 .72rem/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.04em;direction:ltr;opacity:.22;color:var(--muted,#7d8aa0);pointer-events:none;user-select:none}
+@media print{body::after{opacity:.35}}

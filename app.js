@@ -109,7 +109,8 @@
   function viewHome() {
     setTitle(C.pageTitle);
     const t = totals();
-    const hours = Math.round(t.mins / 60);
+    const hours = Math.floor(t.mins / 60);
+    const remMin = t.mins % 60;
     const resume = state.last && MODS[state.last.m] ? MODS[state.last.m] : null;
     const cta = resume
       ? `<a class="btn btn-primary" href="#/m/${resume.id}/${state.last.l}">كمّل من حيث وقفت: ${esc(resume.title)}</a>`
@@ -125,7 +126,7 @@
         <div class="hero-stats">
           <div><b>${nf(t.lessons)}</b><span>درس</span></div>
           <div><b>${nf(t.qs)}</b><span>سؤال واختبار</span></div>
-          <div><b>${hours >= 2 ? nf(hours) : nf(t.mins)}</b><span>${hours >= 2 ? 'ساعة محتوى' : 'دقيقة محتوى'}</span></div>
+          <div><b>${hours >= 2 ? (remMin ? nf(hours) + ' ساعات' : nf(hours)) : nf(t.mins)}</b><span>${hours >= 2 ? (remMin ? 'و' + nf(remMin) + ' دقيقة محتوى' : 'ساعة محتوى') : 'دقيقة محتوى'}</span></div>
           <div><b>0</b><span>جنيه</span></div>
         </div>
       </div>
